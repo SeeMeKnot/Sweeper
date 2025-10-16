@@ -1,0 +1,41 @@
+Training Data v2.0 Summary
+======================================================================
+Schema Version: 3.0
+Timestamp: 2025-10-16T12:47:00.892549
+
+GRID CONFIGURATION:
+  Size: 16x16
+  Horizontal lines: 17
+  Vertical lines: 17
+
+TILE LABELS:
+  Total labeled tiles: 36
+  Label types: 5, flag
+
+BOARD STATES (v2.0):
+  Total snapshots: 1
+
+  Snapshot 1:
+    Grid: 16x16
+    Tiles tracked: 256
+
+
+SHAPE FEATURES (v3.0):
+======================================================================
+
+  Label '5':
+    Samples: 1
+    Aspect Ratio: 1.000 (±0.000)
+    Solidity: 0.709 (±0.000)
+    Circularity: 0.224
+    Holes: 1.00
+    Characteristics: square-like
+
+  Label 'flag':
+    Samples: 35
+    Aspect Ratio: 0.000 (±0.000)
+    Solidity: 0.000 (±0.000)
+    Circularity: 0.000
+    Holes: 0.00
+    Characteristics: tall & thin
+

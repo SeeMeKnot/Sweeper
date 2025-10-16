@@ -1,0 +1,105 @@
+{
+  "121_h": {
+    "pattern_id": "121_h",
+    "canonical_form": "[1,2,1]_h",
+    "orientation": "horizontal",
+    "occurrences": 0,
+    "success_rate": 0.95,
+    "safe_tiles_relative": [
+      {
+        "dr": -1,
+        "dc": -1
+      },
+      {
+        "dr": -1,
+        "dc": 1
+      }
+    ],
+    "mine_tiles_relative": [
+      {
+        "dr": -1,
+        "dc": 0
+      }
+    ],
+    "confidence": 0.95,
+    "last_updated": "2025-10-14T03:54:44.846259"
+  },
+  "121_v": {
+    "pattern_id": "121_v",
+    "canonical_form": "[1,2,1]_v",
+    "orientation": "vertical",
+    "occurrences": 0,
+    "success_rate": 0.95,
+    "safe_tiles_relative": [
+      {
+        "dr": -1,
+        "dc": -1
+      },
+      {
+        "dr": 1,
+        "dc": -1
+      }
+    ],
+    "mine_tiles_relative": [
+      {
+        "dr": 0,
+        "dc": -1
+      }
+    ],
+    "confidence": 0.95,
+    "last_updated": "2025-10-14T03:54:44.846259"
+  },
+  "1221_h": {
+    "pattern_id": "1221_h",
+    "canonical_form": "[1,2,2,1]_h",
+    "orientation": "horizontal",
+    "occurrences": 0,
+    "success_rate": 0.93,
+    "safe_tiles_relative": [
+      {
+        "dr": -1,
+        "dc": 1
+      },
+      {
+        "dr": -1,
+        "dc": 2
+      }
+    ],
+    "mine_tiles_relative": [
+      {
+        "dr": -1,
+        "dc": 0
+      },
+      {
+        "dr": -1,
+        "dc": 3
+      }
+    ],
+    "confidence": 0.93,
+    "last_updated": "2025-10-14T03:54:44.846259"
+  },
+  "11_corner": {
+    "pattern_id": "11_corner",
+    "canonical_form": "[1,1]_adjacent",
+    "orientation": "any",
+    "occurrences": 0,
+    "success_rate": 0.9,
+    "safe_tiles_relative": [
+      {
+        "dr": 0,
+        "dc": 1
+      },
+      {
+        "dr": 1,
+        "dc": 0
+      },
+      {
+        "dr": 1,
+        "dc": 1
+      }
+    ],
+    "mine_tiles_relative": [],
+    "confidence": 0.9,
+    "last_updated": "2025-10-14T03:54:44.846259"
+  }
+}

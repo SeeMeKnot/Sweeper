@@ -1,0 +1,35 @@
+[
+  {
+    "position": [
+      4,
+      5
+    ],
+    "predicted_probability": 0.7,
+    "actual_outcome": true,
+    "context_id": "cn3_patnone",
+    "timestamp": "2025-10-14T03:54:45.451789",
+    "board_config": "f1695403306e"
+  },
+  {
+    "position": [
+      4,
+      4
+    ],
+    "predicted_probability": 0.2,
+    "actual_outcome": false,
+    "context_id": "cn2_patnone",
+    "timestamp": "2025-10-14T03:54:45.457774",
+    "board_config": "f1695403306e"
+  },
+  {
+    "position": [
+      4,
+      6
+    ],
+    "predicted_probability": 0.6,
+    "actual_outcome": true,
+    "context_id": "cn2_patnone",
+    "timestamp": "2025-10-14T03:54:45.462795",
+    "board_config": "f1695403306e"
+  }
+]

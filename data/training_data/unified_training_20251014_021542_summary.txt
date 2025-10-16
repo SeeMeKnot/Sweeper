@@ -1,0 +1,20 @@
+Unified Training Data Summary
+============================================================
+Timestamp: 2025-10-14 02:15:42
+
+GRID CONFIGURATION:
+  Size: 16x16
+  Horizontal lines: 17
+  Vertical lines: 17
+  Line thickness: 2 px
+
+TILE LABELS:
+  Total labeled tiles: 256
+
+  0: 66 samples, mean RGB=(56, 64, 72)
+  1: 68 samples, mean RGB=(94, 135, 141)
+  2: 35 samples, mean RGB=(89, 156, 93)
+  3: 10 samples, mean RGB=(152, 103, 117)
+  4: 3 samples, mean RGB=(160, 114, 164)
+  covered: 57 samples, mean RGB=(76, 84, 92)
+  flag: 19 samples, mean RGB=(122, 107, 112)

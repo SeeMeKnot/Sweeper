@@ -1,0 +1,64 @@
+# Minesweeper Analyzer Configuration
+
+# Application Settings
+app:
+  name: "Minesweeper Analyzer"
+  version: "0.1.0"
+  transparency: 0.3  # 30% opacity
+
+# Screen Capture
+capture:
+  default_monitor: 0
+  selection_color: "#00FF00"
+  selection_width: 2
+
+# Vision Settings
+vision:
+  # Edge detection
+  canny_threshold1: 50
+  canny_threshold2: 150
+
+  # Line detection
+  hough_rho: 1
+  hough_theta: 0.01745329  # 1 degree in radians
+  hough_threshold: 100
+
+  # Tile classification
+  template_matching_method: "TM_CCOEFF_NORMED"
+  confidence_threshold: 0.7
+
+  # Colors (BGR format for OpenCV)
+  covered_color_range:
+    lower: [180, 180, 180]
+    upper: [210, 210, 210]
+
+# Solver Settings
+solver:
+  max_configurations: 10000
+  partition_regions: true
+  enable_trivial_optimization: true
+
+# Overlay Settings
+overlay:
+  colors:
+    safe: "#00FF00"      # Green
+    danger: "#FF0000"    # Red
+    neutral: "#FFFF00"   # Yellow
+  opacity_range:
+    min: 0.1
+    max: 0.8
+  border_width: 1
+  border_color: "#FFFFFF"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "minesweeper_analyzer.log"
+
+# Template Settings
+templates:
+  default_theme: "classic"
+  available_themes:
+    - "classic"
+    - "modern"

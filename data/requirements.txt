@@ -1,0 +1,22 @@
+# Minesweeper Analyzer - Requirements
+# Core dependencies
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+mss>=9.0.0
+
+# Windows support
+pywin32>=306; platform_system=="Windows"
+
+# OCR dependencies (for improved digit recognition)
+easyocr>=1.7.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Constraint solving
+ortools>=9.7.0  # Google OR-Tools CP-SAT solver for large constraint regions
+
+# Optional enhancements
+scikit-image>=0.21.0
+scipy>=1.11.0
+pyyaml>=6.0.0

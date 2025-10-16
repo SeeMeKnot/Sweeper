@@ -1,0 +1,43 @@
+{
+  "image_path": "C:\\Users\\tanea\\Desktop\\1m\\Sweeper\\data\\grid_datasets\\grid_annotation_20251016_114209.png",
+  "original_screenshot": "C:\\Users\\tanea\\Desktop\\1m\\Sweeper\\screenshots\\board_capture_20251016_113956.png",
+  "grid_type": "manual",
+  "horizontal_lines": [
+    2,
+    26,
+    50,
+    74,
+    98,
+    122,
+    146,
+    170,
+    193,
+    218
+  ],
+  "vertical_lines": [
+    2,
+    26,
+    50,
+    74,
+    98,
+    122,
+    146,
+    170,
+    194,
+    218
+  ],
+  "grid_size": {
+    "rows": 9,
+    "cols": 9
+  },
+  "tile_size": {
+    "width": 24,
+    "height": 24
+  },
+  "image_dimensions": {
+    "width": 219,
+    "height": 219
+  },
+  "timestamp": "2025-10-16T11:42:09.077532",
+  "annotator": "manual"
+}

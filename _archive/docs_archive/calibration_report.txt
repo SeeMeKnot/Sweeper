@@ -1,0 +1,49 @@
+Calibration Report: minesweeper_default
+Timestamp: 2025-10-13T20:47:17.733955
+Tile Size: 18x18
+Accuracy Score: 0.00%
+
+Color Profiles:
+------------------------------------------------------------
+
+FLAGGED
+  Mean RGB: (108, 81, 88)
+  Std RGB:  (35, 8, 11)
+  Mean HSV: (123.6, 81.6, 123.4)
+  Samples: 7
+  Confidence: 82.00%
+
+MINE
+  Mean RGB: (75, 83, 91)
+  Std RGB:  (5, 5, 5)
+  Mean HSV: (105.0, 46.5, 91.9)
+  Samples: 166
+  Confidence: 95.00%
+
+NUMBER_1
+  Mean RGB: (78, 109, 134)
+  Std RGB:  (16, 31, 43)
+  Mean HSV: (104.2, 86.2, 135.3)
+  Samples: 75
+  Confidence: 70.00%
+
+NUMBER_2
+  Mean RGB: (71, 106, 81)
+  Std RGB:  (11, 29, 8)
+  Mean HSV: (88.7, 79.4, 111.5)
+  Samples: 23
+  Confidence: 84.00%
+
+NUMBER_7
+  Mean RGB: (53, 59, 65)
+  Std RGB:  (16, 18, 20)
+  Mean HSV: (83.2, 42.9, 66.3)
+  Samples: 22
+  Confidence: 82.00%
+
+UNKNOWN
+  Mean RGB: (70, 78, 86)
+  Std RGB:  (9, 9, 9)
+  Mean HSV: (105.0, 47.7, 86.5)
+  Samples: 331
+  Confidence: 91.00%

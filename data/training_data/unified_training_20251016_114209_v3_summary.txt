@@ -1,0 +1,79 @@
+Training Data v2.0 Summary
+======================================================================
+Schema Version: 3.0
+Timestamp: 2025-10-16T11:42:09.064567
+
+GRID CONFIGURATION:
+  Size: 9x9
+  Horizontal lines: 10
+  Vertical lines: 10
+
+TILE LABELS:
+  Total labeled tiles: 85
+  Label types: 0, 1, 2, 3, flag, 4, covered
+
+BOARD STATES (v2.0):
+  Total snapshots: 1
+
+  Snapshot 1:
+    Grid: 9x9
+    Tiles tracked: 81
+
+
+SHAPE FEATURES (v3.0):
+======================================================================
+
+  Label '0':
+    Samples: 30
+    Aspect Ratio: 0.960 (±0.179)
+    Solidity: 0.963 (±0.179)
+    Circularity: 0.765
+    Holes: 0.97
+    Characteristics: square-like
+
+  Label '1':
+    Samples: 23
+    Aspect Ratio: 0.435 (±0.496)
+    Solidity: 0.435 (±0.496)
+    Circularity: 0.346
+    Holes: 0.43
+
+  Label '2':
+    Samples: 11
+    Aspect Ratio: 0.273 (±0.445)
+    Solidity: 0.269 (±0.439)
+    Circularity: 0.211
+    Holes: 0.27
+    Characteristics: tall & thin
+
+  Label '3':
+    Samples: 2
+    Aspect Ratio: 0.500 (±0.500)
+    Solidity: 0.323 (±0.323)
+    Circularity: 0.118
+    Holes: 0.50
+
+  Label '4':
+    Samples: 1
+    Aspect Ratio: 1.000 (±0.000)
+    Solidity: 0.674 (±0.000)
+    Circularity: 0.349
+    Holes: 1.00
+    Characteristics: square-like
+
+  Label 'covered':
+    Samples: 10
+    Aspect Ratio: 0.968 (±0.025)
+    Solidity: 0.852 (±0.029)
+    Circularity: 0.532
+    Holes: 1.90
+    Characteristics: square-like, has holes
+
+  Label 'flag':
+    Samples: 8
+    Aspect Ratio: 0.125 (±0.331)
+    Solidity: 0.110 (±0.291)
+    Circularity: 0.079
+    Holes: 0.12
+    Characteristics: tall & thin
+

@@ -1,0 +1,55 @@
+Training Data v2.0 Summary
+======================================================================
+Schema Version: 3.0
+Timestamp: 2025-10-16T11:38:14.518812
+
+GRID CONFIGURATION:
+  Size: 9x9
+  Horizontal lines: 10
+  Vertical lines: 10
+
+TILE LABELS:
+  Total labeled tiles: 85
+  Label types: 1, 2, covered, 0
+
+BOARD STATES (v2.0):
+  Total snapshots: 1
+
+  Snapshot 1:
+    Grid: 9x9
+    Tiles tracked: 81
+
+
+SHAPE FEATURES (v3.0):
+======================================================================
+
+  Label '0':
+    Samples: 30
+    Aspect Ratio: 0.433 (±0.496)
+    Solidity: 0.433 (±0.496)
+    Circularity: 0.345
+    Holes: 0.43
+
+  Label '1':
+    Samples: 19
+    Aspect Ratio: 0.421 (±0.494)
+    Solidity: 0.421 (±0.494)
+    Circularity: 0.335
+    Holes: 0.42
+
+  Label '2':
+    Samples: 8
+    Aspect Ratio: 0.250 (±0.433)
+    Solidity: 0.250 (±0.433)
+    Circularity: 0.199
+    Holes: 0.25
+    Characteristics: tall & thin
+
+  Label 'covered':
+    Samples: 28
+    Aspect Ratio: 0.978 (±0.034)
+    Solidity: 0.831 (±0.087)
+    Circularity: 0.438
+    Holes: 1.00
+    Characteristics: square-like
+

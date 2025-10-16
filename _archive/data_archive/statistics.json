@@ -1,0 +1,9 @@
+{
+  "total_training_sessions": 0,
+  "total_board_snapshots": 0,
+  "total_patterns_learned": 0,
+  "total_moves_analyzed": 0,
+  "overall_accuracy": 0.0,
+  "last_training_date": "2025-10-14T03:54:44.847256",
+  "schema_version": "2.0"
+}

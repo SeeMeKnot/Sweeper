@@ -1,0 +1,20 @@
+Training Data v2.0 Summary
+======================================================================
+Schema Version: 2.0
+Timestamp: 2025-10-14T04:07:08.298149
+
+GRID CONFIGURATION:
+  Size: 19x18
+  Horizontal lines: 20
+  Vertical lines: 19
+
+TILE LABELS:
+  Total labeled tiles: 238
+  Label types: 0, 1, 2, 3, covered, 4
+
+BOARD STATES (v2.0):
+  Total snapshots: 1
+
+  Snapshot 1:
+    Grid: 19x18
+    Tiles tracked: 342

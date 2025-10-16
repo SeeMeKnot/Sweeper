@@ -1,0 +1,27 @@
+{
+  "test_121": {
+    "pattern_id": "test_121",
+    "canonical_form": "[1,2,1]",
+    "orientation": "horizontal",
+    "occurrences": 5,
+    "success_rate": 0.9,
+    "safe_tiles_relative": [
+      {
+        "dr": -1,
+        "dc": -1
+      },
+      {
+        "dr": -1,
+        "dc": 1
+      }
+    ],
+    "mine_tiles_relative": [
+      {
+        "dr": -1,
+        "dc": 0
+      }
+    ],
+    "confidence": 0.9,
+    "last_updated": "2025-10-14T03:35:17.397157"
+  }
+}

@@ -1,0 +1,119 @@
+┌─────────────────────────────────────────────────────────────────────────┐
+│                    OVERLAY CLICK-THROUGH QUICK REFERENCE                │
+│                              Issue #3 - FIXED                           │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ QUICK TEST                                                              │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  python test_overlay_api.py
+
+  Look for: "Test PASSED: Click-through is properly configured!"
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ FILES CHANGED                                                           │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  gui/overlay_window.py
+    - Line 11: Added time import
+    - Lines 69-70: Added 100ms initialization delay
+    - Lines 198-376: Enhanced _make_click_through() method
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ KEY IMPROVEMENTS                                                        │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  ✓ Added window initialization delay (100ms)
+  ✓ Set WS_EX_TRANSPARENT flag correctly
+  ✓ Added WS_EX_TOOLWINDOW flag
+  ✓ Call SetLayeredWindowAttributes
+  ✓ Force window update with SetWindowPos
+  ✓ Comprehensive logging
+  ✓ Retry logic if flags fail
+  ✓ Complete verification
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ WHAT WORKS NOW                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  ✓ Overlay appears at 30% opacity
+  ✓ Overlay stays on top
+  ✓ Clicks pass through to game underneath
+  ✓ Probability heatmap displays correctly
+  ✓ Game remains playable with overlay active
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ WINDOWS API FLAGS                                                       │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  WS_EX_LAYERED      (0x00080000)  - Enables transparency
+  WS_EX_TRANSPARENT  (0x00000020)  - Enables click-through
+  WS_EX_TOOLWINDOW   (0x00000080)  - Improves click-through
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ SUCCESS INDICATORS IN LOGS                                              │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  "Window handle (HWND): [non-zero]" ✓
+  "SetWindowLongW succeeded!" ✓
+  "WS_EX_LAYERED: True" ✓
+  "WS_EX_TRANSPARENT: True" ✓
+  "SUCCESS: Click-through enabled successfully!" ✓
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ TROUBLESHOOTING                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  Problem: Window handle is 0
+  Fix: Increase initialization delay to 200ms
+
+  Problem: SetWindowLongW fails
+  Fix: Run as administrator OR check Windows version
+
+  Problem: Flags not set
+  Fix: Code includes automatic retry logic
+
+  See DEBUG_OVERLAY.md for detailed troubleshooting
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ DOCUMENTATION                                                           │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  SUMMARY_ISSUE_3.txt              - Executive summary
+  ISSUE_3_RESOLUTION.md            - Complete resolution report
+  OVERLAY_CLICKTHROUGH_FIX.md      - Technical documentation
+  DEBUG_OVERLAY.md                 - Troubleshooting guide
+  QUICK_REFERENCE_OVERLAY.txt      - This file
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ TEST FILES                                                              │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  test_overlay_api.py              - Automated verification
+  test_overlay_clickthrough.py     - Interactive GUI test
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ STATUS                                                                  │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  Issue #3: RESOLVED ✓
+  Testing: PASSED ✓
+  Documentation: COMPLETE ✓
+  Ready for: PRODUCTION ✓
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ CONTACT POINTS IN CODE                                                  │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  Function: create_overlay()
+  File: gui/overlay_window.py
+  Lines: 25-75
+
+  Function: _make_click_through()
+  File: gui/overlay_window.py
+  Lines: 198-376
+
+═══════════════════════════════════════════════════════════════════════════
+                         Issue #3 - COMPLETE ✓
+═══════════════════════════════════════════════════════════════════════════

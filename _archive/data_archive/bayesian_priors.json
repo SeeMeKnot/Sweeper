@@ -1,0 +1,38 @@
+{
+  "cn0_patnone": {
+    "context_id": "cn0_patnone",
+    "mean": 0.5,
+    "variance": 0.25,
+    "alpha": 1.0,
+    "beta": 1.0,
+    "sample_count": 0,
+    "last_updated": "2025-10-14T03:54:44.938476"
+  },
+  "cn1_patnone": {
+    "context_id": "cn1_patnone",
+    "mean": 0.5,
+    "variance": 0.25,
+    "alpha": 1.0,
+    "beta": 1.0,
+    "sample_count": 0,
+    "last_updated": "2025-10-14T03:54:44.938476"
+  },
+  "cn2_patnone": {
+    "context_id": "cn2_patnone",
+    "mean": 0.5,
+    "variance": 0.05,
+    "alpha": 2.0,
+    "beta": 2.0,
+    "sample_count": 2,
+    "last_updated": "2025-10-14T03:54:45.462795"
+  },
+  "cn3_patnone": {
+    "context_id": "cn3_patnone",
+    "mean": 0.6666666666666666,
+    "variance": 0.05555555555555555,
+    "alpha": 2.0,
+    "beta": 1.0,
+    "sample_count": 1,
+    "last_updated": "2025-10-14T03:54:45.451789"
+  }
+}

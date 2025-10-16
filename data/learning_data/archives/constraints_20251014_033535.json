@@ -1,0 +1,9 @@
+{
+  "adjacent": {
+    "constraint_type": "adjacent",
+    "weight": 1.05,
+    "sample_count": 50,
+    "success_rate": 0.92,
+    "last_updated": "2025-10-14T03:35:17.397157"
+  }
+}
