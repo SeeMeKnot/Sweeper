@@ -85,3 +85,10 @@ htmlcov/
 
 # pyenv
 .python-version
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+data/build/
+data/dist/
